@@ -23,6 +23,11 @@ mkdir -p "$ROOT/reports"
 OVERALL=$(awk -F',' 'NR==2 {print $0}' "$REPORT")
 IFS=',' read -r TYPE ROUTE TOTAL AVG MAX ON_TIME DELAYED MAJOR <<< "$OVERALL"
 
+if [[ -z "$OVERALL" || "$TYPE" != "overall" ]]; then
+    echo "ERROR: Summary report is missing its overall statistics row." >&2
+    exit 1
+fi
+
 ON_TIME_PERCENT=$(awk -v a="$ON_TIME" -v b="$TOTAL" \
     'BEGIN {if (b > 0) printf "%.2f", (a/b)*100; else print "0.00"}')
 
@@ -454,6 +459,16 @@ tbody tr:hover { background: #f8faff; }
         <img class="chart" src="charts/average_delay_by_route.png"
              alt="Average delay by route">
     </div>
+
+	 <div class="panel">
+        <div class="panel-heading">
+            <h3>Record Counts by Route</h3>
+            <span>GNUplot generated</span>
+        </div>
+        <img class="chart" src="charts/record_counts_by_route.png"
+             alt="On-time, delayed, and major-delay records by route">
+    </div>
+
 </section>
 
 <section id="routes">

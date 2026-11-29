@@ -21,11 +21,12 @@ awk -F',' 'NR > 2 {print $2, $4}' "$REPORT" |
 
 echo "Chart data prepared."
 
-# Generate the route-wise chart.
+# Generate both route-wise charts.
 cd "$ROOT"
 gnuplot scripts/average_delay.gnuplot
+gnuplot scripts/record_counts.gnuplot
 
-echo "GNUplot chart generated."
+echo "Both GNUplot charts generated."
 
 # Generate the HTML report.
 bash scripts/generate_html_report.sh

@@ -393,6 +393,16 @@ tbody tr:hover { background: #f8faff; }
         <img class="chart" src="charts/average_delay_by_route.png"
              alt="Average delay by route">
     </div>
+
+	 <div class="panel">
+        <div class="panel-heading">
+            <h3>Record Counts by Route</h3>
+            <span>GNUplot generated</span>
+        </div>
+        <img class="chart" src="charts/record_counts_by_route.png"
+             alt="On-time, delayed, and major-delay records by route">
+    </div>
+
 </section>
 
 <section id="routes">
@@ -612,11 +622,10 @@ tbody tr:hover { background: #f8faff; }
         </div>
         <div class="info-box">
             <div class="info-label">Latest pipeline log</div>
-            <div class="info-value" style="font-size:14px">pipeline_20261128_115024.log</div>
+            <div class="info-value" style="font-size:14px">pipeline_20261115_115224.log</div>
         </div>
 <h4>Recent pipeline output</h4>
 <pre style="white-space:pre-wrap;overflow-wrap:anywhere;font-size:11px;color:#68758c;background:#f7f9fd;padding:15px;border-radius:8px">
-    Stop:         45124 (sequence 29)
     Scheduled:    2026-04-18T16:52:00Z
     Actual:       2026-04-18T17:23:59Z
     Delay:        31.98 min
@@ -629,8 +638,9 @@ tbody tr:hover { background: #f8faff; }
     Delay:        31.87 min
 
 ... and 105 more not shown (full list: logs/alerts.log in log-only/send mode)
-2026-11-28 11:50:26 [INFO] Alerts: finished OK
-2026-11-28 11:50:26 [INFO] ========== Pipeline completed successfully ==========
+==========================================
+Pipeline completed successfully at: Sun Nov 15 11:52:25 UTC 2026
+==========================================
 </pre>
     </div>
 </section>

@@ -1,4 +1,4 @@
-# Data Ingestion Module — Person 1
+# Data Ingestion Module 
 
 ## 1. Overview
 
@@ -17,9 +17,9 @@ The module reads a timetable CSV file and a live-update JSON feed, validates the
 
 ## 3. Technologies Used
 
-- Bash — ingestion workflow and error handling.
-- jq — JSON parsing and validation.
-- awk — CSV structure and field validation.
+- Bash - ingestion workflow and error handling.
+- jq - JSON parsing and validation.
+- awk - CSV structure and field validation.
 
 ## 4. Input Formats
 
@@ -107,7 +107,7 @@ LIVE_JSON=/path/to/live_updates.json \
 LIVE_CSV=/path/to/output.csv \
 ./scripts/ingest.sh
 ```
-### 8.1 Integration with Person 2
+### 8.1 Integration 
 
 After successful ingestion, the standardized file is available at:
 

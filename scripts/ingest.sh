@@ -1,6 +1,6 @@
 #!/bin/bash
 # Public Transport Timetable & Delay Tracker
-# Person 1: Data Ingestion
+# Data Ingestion
 
 set -Eeuo pipefail
 

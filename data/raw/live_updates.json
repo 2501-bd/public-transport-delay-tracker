@@ -1,5 +1,5 @@
 [
-  {
+   {
     "service_date": "2026-04-17",
     "trip_id": "002f27fe-d-4f30c92b-0",
     "vehicle_id": "0968",
@@ -16,7 +16,7 @@
     "stop_sequence": 3,
     "actual_arrival_utc": "2026-04-18T00:41:14Z",
     "confidence": "medium"
-  },
+  },  
   {
     "service_date": "2026-04-17",
     "trip_id": "002f27fe-d-4f30c92b-0",

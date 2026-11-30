@@ -23,3 +23,12 @@ Plain CSV, no quoted fields. Malformed rows are skipped with a warning.
 
 ### Exit codes
 0 ok (including no alerts) | 1 bad option/config | 2 missing/invalid input | 3 delivery failure (alert still logged)
+
+### Email delivery (mailx)
+
+- Send mode: `scripts/send_alerts.sh -m send -r recipient@example.com`
+- Requires `mailx` (package `bsd-mailx`) and a working mail transport (e.g. Postfix or an SMTP relay).
+- Verified: with Postfix in "Local only" mode, the alert email was delivered to the local mailbox and read with `mail`. The message had the subject `[Transit Alert] 1 major delay(s) (>= 15 min)` and showed route, trip, vehicle, stop, scheduled time, actual time and delay minutes.
+- Delivery to external inboxes (e.g. Gmail) needs an SMTP relay with credentials; this is not configured in this project.
+- If mailx is missing, MAIL_TO is empty, or mailx fails, the alert is still written to logs/alerts.log and the script exits 3.
+- Default mode is dry-run, so the pipeline never sends email unless send mode is chosen.

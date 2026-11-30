@@ -113,7 +113,7 @@ After successful ingestion, the standardized file is available at:
 
 `data/live_updates.csv`
 
-Person 2's delay-processing module should consume this file using the agreed field names and data contract.
+delay-processing module should consume this file using the agreed field names and data contract.
 
 The ingestion module does not calculate delay minutes. It prepares and validates the input for downstream processing.
 ## 9. Data Source and Limitations
